@@ -129,6 +129,8 @@ results/                     10G 汇总 CSV 与原始 NVML 遥测
 
 ## 许可证与致谢
 
-代码使用 Apache-2.0。SGLang 由 [SGLang project](https://github.com/sgl-project/sglang)
+Ciender 的原创部分采用 [Ciender Benchmark License 1.0（NO CLAUDE）](LICENSE)。
+第三方材料沿用各自的许可，详见 [SGLang 原始许可证和版权声明](licenses/SGLang-Apache-2.0.txt)。
+SGLang 由 [SGLang project](https://github.com/sgl-project/sglang)
 开发；Qwen3.6、ShareGPT 和 LongBench-v2 遵循各自许可证。CMP 170HX 8G 测试数据由
 9527 vincentdim 提供。

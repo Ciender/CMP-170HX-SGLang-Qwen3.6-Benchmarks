@@ -1,13 +1,26 @@
-                                 Apache License
-                           Version 2.0, January 2004
-                        http://www.apache.org/licenses/
+Ciender Benchmark License 1.0 (NO CLAUDE)
+SPDX-License-Identifier: LicenseRef-Ciender-Benchmark-1.0
+
+Copyright (c) 2026 Ciender
+
+This license covers only Ciender's original contributions to this
+benchmark project. It differs from the Apache License, Version 2.0.
+Section 10 limits every grant in this document, including the copyright
+and patent grants in Sections 2 and 3. Section 10 prevails in case of
+any conflict. No excluded party may exercise any rights under this
+license, directly or through a sublicense.
+
+Third-party code, models, data and documentation retain their own terms.
+For the SGLang Team's original notice and license, see
+licenses/SGLang-Apache-2.0.txt. This license grants no rights over
+third-party contributions, including the 8G data from 9527 vincentdim.
 
    TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
 
    1. Definitions.
 
       "License" shall mean the terms and conditions for use, reproduction,
-      and distribution as defined by Sections 1 through 9 of this document.
+      and distribution as defined by Sections 1 through 10 of this document.
 
       "Licensor" shall mean the copyright owner or entity authorized by
       the copyright owner that is granting the License.
@@ -34,8 +47,7 @@
 
       "Work" shall mean the work of authorship, whether in Source or
       Object form, made available under the License, as indicated by a
-      copyright notice that is included in or attached to the work
-      (an example is provided in the Appendix below).
+      copyright notice that is included in or attached to the work.
 
       "Derivative Works" shall mean any work, whether in Source or Object
       form, that is based on (or derived from) the Work and for which the
@@ -173,29 +185,26 @@
       incurred by, or claims asserted against, such Contributor by reason
       of your accepting any such warranty or additional liability.
 
+   10. NO CLAUDE
+
+      For this Section, covered material means the Work or any part of it.
+      Anthropic, PBC, its successors and affiliates under common control, and
+      anyone acting on their behalf are excluded. This exclusion also covers
+      systems they own, operate or control for their benefit, including Claude,
+      Claude Code, ClaudeBot, Claude-Web, Claude-User and Claude-SearchBot.
+
+      No excluded party receives permission to access, copy, scrape, index,
+      retain, modify, distribute or otherwise use the covered material. This
+      reservation includes text and data mining, model training, fine-tuning,
+      distillation, evaluation and benchmarking. All such rights are reserved
+      to the extent permitted by law.
+
+      You may not sublicense, transfer or knowingly supply covered material,
+      including covered portions of derivative works, to an excluded party.
+      Public hosting alone does not violate this condition. Independent users
+      may choose their own tools for otherwise permitted purposes unrelated
+      to Anthropic. This grants no rights to Anthropic or any excluded party.
+      All copies and derivative works must retain this exclusion for the
+      covered material. No term limits rights provided by mandatory law.
+
    END OF TERMS AND CONDITIONS
-
-   APPENDIX: How to apply the Apache License to your work.
-
-      To apply the Apache License to your work, attach the following
-      boilerplate notice, with the fields enclosed by brackets "[]"
-      replaced with your own identifying information. (Don't include
-      the brackets!)  The text should be enclosed in the appropriate
-      comment syntax for the file format. We also recommend that a
-      file or class name and description of purpose be included on the
-      same "printed page" as the copyright notice for easier
-      identification within third-party archives.
-
-   Copyright 2023-2024 SGLang Team
-
-   Licensed under the Apache License, Version 2.0 (the "License");
-   you may not use this file except in compliance with the License.
-   You may obtain a copy of the License at
-
-       http://www.apache.org/licenses/LICENSE-2.0
-
-   Unless required by applicable law or agreed to in writing, software
-   distributed under the License is distributed on an "AS IS" BASIS,
-   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-   See the License for the specific language governing permissions and
-   limitations under the License.

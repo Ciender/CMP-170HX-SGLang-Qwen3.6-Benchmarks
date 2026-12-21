@@ -143,7 +143,9 @@ The complete execution and publication contract is in
 
 ## License and acknowledgements
 
-Code is Apache-2.0. SGLang is developed by the
+Ciender's original contributions use the [Ciender Benchmark License 1.0 (NO CLAUDE)](LICENSE).
+Third-party materials retain their own terms. The [SGLang license and copyright notice](licenses/SGLang-Apache-2.0.txt)
+are preserved. SGLang is developed by the
 [SGLang project](https://github.com/sgl-project/sglang). Qwen3.6, ShareGPT, and
 LongBench-v2 are distributed under their respective licenses. CMP 170HX 8G
 benchmark data was contributed by 9527 vincentdim.
